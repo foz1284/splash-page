@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- EDIT: browser tab title and search description -->
+    <title>Project Name: coming soon</title>
+    <meta name="description" content="Project Name is coming soon.">
+
+    <meta name="theme-color" content="#0f3a40">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <!-- EDIT: project name -->
+      <p class="name">Project Name</p>
+
+      <div class="message">
+        <h1>Coming soon</h1>
+        <!-- EDIT: one short line -->
+        <p class="line">One short line about the project goes here.</p>
+      </div>
+    </main>
+
+    <!-- Decorative door. In the SVG, y = 0 is the line where the wall meets the floor. -->
+    <div class="scene" aria-hidden="true">
+      <svg class="door" viewBox="0 -440 200 440" focusable="false">
+        <defs>
+          <linearGradient id="spill" gradientUnits="userSpaceOnUse" x1="20" y1="0" x2="-240" y2="420">
+            <stop offset="0" stop-color="#ffdc7c" stop-opacity="1"/>
+            <stop offset="1" stop-color="#ffdc7c" stop-opacity="0.12"/>
+          </linearGradient>
+        </defs>
+        <polygon class="spill" fill="url(#spill)" points="0,0 50,0 50,17 -190,640 -1000,640"/>
+        <rect class="frame" x="-9" y="-429" width="218" height="429"/>
+        <rect class="light" width="190" height="421" y="-420"/>
+        <g class="leaf">
+          <polygon class="leaf-face" points="200,-420 50,-440 50,17 200,0"/>
+          <polygon class="leaf-edge" points="50,-440 43,-438 43,16 50,17"/>
+          <circle class="knob" cx="70" cy="-198" r="6"/>
+        </g>
+      </svg>
+    </div>
+  </body>
+</html>
